@@ -20,9 +20,6 @@
 - Em đang tìm hiểu về nguyên lý hoạt động của robot giải mê cung
 - Hiện tại em đang tìm hiểu, lập trình xử lý được phản hồi từ cảm biến. Em cũng nghiên cứu cách thuật toán floodfill hoạt động và cách áp dụng các bộ lọc phần mềm để giảm nhiễu cho dữ liệu đầu vào
 
-### 4.2 Nghiên cứu về sử dụng mô hình AI để nhận diện lỗi trên PCB
-- Trong quá trình tìm hiểu lý thuyết về kiến trúc mô hình YOLOv11, cách hình ảnh được chuyển thành tensor trước khi đưa vào xử lý, khải niếm cơ bản và cách các module convolution, max pooling, C2PSA, C3K2 tác động lên tensor dữ liệu để hiểu luồng xử lý trước khi thực hành
-
 ## 5. Định hướng 
 - Kiến thức của em vẫn còn yếu, phần lớn chỉ dừng ở mức lắp ghép hoặc tìm hiểu lý thuyết. Mục tiêu sắp tới của em là cải thiện kĩ năng lập trình, tư duy hệ thống, học các áp dụng lý thuyết để thực sự cải thiện các dự án
 
