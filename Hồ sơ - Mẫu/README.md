@@ -1,27 +1,24 @@
 # Hồ sơ cá nhân
-## 1. Thông tin cá nhân
+## A. Giới thiệu
 - Họ & tên: Lê Quốc Hùng
 - Mã sinh viên: B24DCDT127
+- Chuyên ngành: Điện tử máy tính
 - Giới thiệu bản thân: Em là một sinh viên năm 3 có sự yêu thích với phần mềm nhúng và robot. Em mong muốn được tham gia lab để rèn luyện thêm và áp dụng các kiến thức được học vào thực tế 
 
-## 2. Các kĩ năng đã có 
-- Kĩ năng lập trình ngôn ngữ C
-- Lập trình vi điều khiển cơ bản và giao tiếp cảm biến
+## B. Các nội dung tìm hiểu và đã làm
+- Lập trình sử dụng ngôn ngữ C
+- Lập trình vi điều khiển ESP32 và STM32 sử dụng ArduinoIDE, STM32cubeIDE.
+- Lập trình giao tiếp cảm biến: Tìm hiểu và thực hành giao tiếp có sử dụng thư viện các giao thức UART, I2C, SPI và One-wire để triển khai giao tiếp với cảm biến như DHT11, giao tiếp giữa 2 vi điều khiển ESP32
+- Sử dụng IC 74HC595 để bật tắt các thanh trong led 7 đoạn
+- Lập trình thanh ghi stm32 ở mức cơ bản, biết cấu hình clock, thanh ghi PSC và ARR
 
-## 3. Các dự án đã tham gia
-### 3.1 Hệ thống BLE 
-- Thiết kế hệ thống đọc dữ liệu nhiệt độ từ môi trường, truyền dữ liệu nhận được qua BLE và hiển thị lên web qua Github Webpage
+## C. Mục tiêu nghiên cứu
+- Em muốn nghiên cứu và tìm hiểu về robot, hệ thống nhúng có liên quan đến thu thập dữ liệu và điều khiển chuyển động
 
-### 3.2 Xe dò line 
-- Lắp ráp xe dò line sử dụng arduino uno, module IR sensor, driver cơ bản, tìm hiểu và áp dụng thử thuật toán PID để cân bằng bot trong khi dò line
 
-## 4. Các dự án đang thực hiện
-### 4.1 Thuật toán điều khiển cho Micromouse
-- Em đang tìm hiểu về nguyên lý hoạt động của robot giải mê cung
-- Hiện tại em đang tìm hiểu, lập trình xử lý được phản hồi từ cảm biến. Em cũng nghiên cứu cách thuật toán floodfill hoạt động và cách áp dụng các bộ lọc phần mềm để giảm nhiễu cho dữ liệu đầu vào
 
-## 5. Định hướng 
-- Kiến thức của em vẫn còn yếu, phần lớn chỉ dừng ở mức lắp ghép hoặc tìm hiểu lý thuyết. Mục tiêu sắp tới của em là cải thiện kĩ năng lập trình, tư duy hệ thống, học các áp dụng lý thuyết để thực sự cải thiện các dự án
+
+
 
 
 
