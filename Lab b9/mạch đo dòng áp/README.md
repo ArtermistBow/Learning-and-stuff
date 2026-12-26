@@ -34,3 +34,10 @@ pin diagram của IC INA226
 
 
 ![alt text](image-2.png)
+
+
+
+### 4. Dung tích đã nạp 
+
+- Sau khi có được dòng điện I, dung tích đã nạp được kể từ lúc kết nối thiết bị được tính bằng công thức: mAh_mới = mAh_cũ + (I * t/(60*60))
+- Giải thích: xem đã nạp được nhiêu bằng cách lấy dòng qua dây / 1sec nhân với thời gian lấy mẫu, vì đơn vị là mAh nên sẽ chia cho số giây trong 1 giờ là 60*60
